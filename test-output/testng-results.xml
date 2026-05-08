@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-06T20:31:41 IST" name="Default suite" finished-at="2026-05-06T20:31:48 IST" duration-ms="7121">
+    <groups>
+    </groups>
+    <test started-at="2026-05-06T20:31:41 IST" name="Default test" finished-at="2026-05-06T20:31:48 IST" duration-ms="7121">
+      <class name="api.test.StoreTest">
+        <test-method is-config="true" signature="generatedata()[pri:0, instance:api.test.StoreTest@662ac478]" started-at="2026-05-06T20:31:41 IST" name="generatedata" finished-at="2026-05-06T20:31:41 IST" duration-ms="56" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- generatedata -->
+        <test-method signature="testCreateOrder()[pri:1, instance:api.test.StoreTest@662ac478]" started-at="2026-05-06T20:31:41 IST" name="testCreateOrder" finished-at="2026-05-06T20:31:45 IST" duration-ms="4016" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateOrder -->
+        <test-method signature="testgetOrder()[pri:2, instance:api.test.StoreTest@662ac478]" started-at="2026-05-06T20:31:45 IST" name="testgetOrder" finished-at="2026-05-06T20:31:47 IST" duration-ms="1519" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testgetOrder -->
+        <test-method signature="testdeleteorder()[pri:3, instance:api.test.StoreTest@662ac478]" started-at="2026-05-06T20:31:47 IST" name="testdeleteorder" finished-at="2026-05-06T20:31:48 IST" duration-ms="1473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testdeleteorder -->
+      </class> <!-- api.test.StoreTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

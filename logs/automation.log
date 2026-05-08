@@ -1,0 +1,10 @@
+2026-05-04 14:30:19 [main] DEBUG api.test.UsersTest - debugging------
+2026-05-04 14:30:19 [main] INFO  api.test.UsersTest - -----------Creating User------------
+2026-05-04 14:30:23 [main] INFO  api.test.UsersTest - -----------User Created------------
+2026-05-04 14:30:23 [main] INFO  api.test.UsersTest - -----------getting user info of a particular user------------
+2026-05-04 14:33:16 [main] DEBUG api.test.UsersTest - debugging------
+2026-05-04 14:33:16 [main] INFO  api.test.UsersTest - -----------Creating User------------
+2026-05-04 14:33:20 [main] INFO  api.test.UsersTest - -----------User Created------------
+2026-05-04 14:33:20 [main] INFO  api.test.UsersTest - -----------getting user info of a particular user------------
+2026-05-04 14:33:24 [main] INFO  api.test.UsersTest - -----------User details updated------------
+2026-05-04 14:33:25 [main] INFO  api.test.UsersTest - -----------User Deleted------------
